@@ -1,0 +1,21 @@
+{
+	"name": "sql_sink_ds",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "dl_ls",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": "standard/sqldata",
+				"fileSystem": "raw"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

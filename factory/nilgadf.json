@@ -1,0 +1,16 @@
+{
+	"name": "nilgadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2caf893a-e5d3-4b57-93de-a0999e3896d3",
+		"tenantId": "e0793d39-0939-496d-b129-198edd916feb"
+	}
+}
